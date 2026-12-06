@@ -1,5 +1,7 @@
 ---
 # vars file for kapp
+kapp_os: '{{ ansible_facts["system"] | lower }}'
+kapp_arch: '{{ kapp_arch_map[ansible_facts["architecture"]] }}'
 kapp_platform: '{{ kapp_os }}-{{ kapp_arch }}'
 kapp_url: '{{ kapp_mirror }}/v{{ kapp_ver }}/kapp-{{ kapp_platform }}{{ kapp_dotexe | default("") }}'
 kapp_checksum: '{{ kapp_checksums[kapp_ver][kapp_platform] }}'
