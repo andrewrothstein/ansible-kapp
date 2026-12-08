@@ -1,6 +1,6 @@
 ---
 # defaults file for kapp
-kapp_ver: 0.66.2
+kapp_ver: 0.66.3
 kapp_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -334,3 +334,14 @@ kapp_checksums:
     linux-arm64: sha256:3c2fc725afee527a0e38b4da55e41bdddf608d27a1ee830c29ba566132366fcb
     # https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-windows-amd64.exe
     windows-amd64: sha256:13e430858479a68bee76bae1edc1049431b2ef200f20a8917bd62173d0875608
+  '0.66.3':
+    # https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-darwin-amd64
+    darwin-amd64: sha256:a9193ea7251f309082fe32f4763689ddc04cee5e00d5a61d6a9fe5ae99b23d9a
+    # https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-darwin-arm64
+    darwin-arm64: sha256:aff52d7e503ccda0fdff355dee96094bd20620b3f064840ebcfae428dd362f93
+    # https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-linux-amd64
+    linux-amd64: sha256:b115e720875b6cb660922bfc7b5f29cc63a70e2847b457d0c8c7dc435130d1eb
+    # https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-linux-arm64
+    linux-arm64: sha256:abe8120683ca8f59d7b8b4ddb65398431f8a71d0e0a5934351371fe02c7c8d85
+    # https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-windows-amd64.exe
+    windows-amd64: sha256:4331be7cab44e0b8497ee51e45f859ea4460da26685d8031417c8af9ef83a761
